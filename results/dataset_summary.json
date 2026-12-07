@@ -1,0 +1,33 @@
+{
+    "total_players": 18278,
+    "original_attributes": 104,
+    "processed_attributes": 60,
+    "total_clubs": 698,
+    "total_nationalities": 162,
+    "outfield_players": 16242,
+    "goalkeepers": 2036,
+    "duplicate_rows": 0,
+    "position_distribution": {
+        "CB": 3162,
+        "ST": 2582,
+        "CM": 2193,
+        "GK": 2036,
+        "CDM": 1424,
+        "RB": 1314,
+        "LB": 1303,
+        "CAM": 1146,
+        "RM": 1050,
+        "LM": 1049,
+        "LW": 378,
+        "RW": 369,
+        "CF": 113,
+        "LWB": 90,
+        "RWB": 69
+    },
+    "position_group_distribution": {
+        "Midfielder": 6862,
+        "Defender": 5938,
+        "Forward": 3442,
+        "Goalkeeper": 2036
+    }
+}

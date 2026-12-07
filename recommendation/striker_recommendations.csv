@@ -1,0 +1,6 @@
+sofifa_id,short_name,club,nationality,age,player_positions,overall,potential,shooting,pace,dribbling,physic,passing,defending,value_eur
+173731,G. Bale,Real Madrid,Wales,29,"RW, LW, ST",85,85,87.0,91.0,82.0,76.0,82.0,58.0,37500000
+193301,A. Lacazette,Arsenal,France,28,ST,86,86,85.0,82.0,86.0,74.0,75.0,40.0,46000000
+200610,K. Volland,Bayer 04 Leverkusen,Germany,26,"ST, RW, LW",82,83,84.0,76.0,79.0,83.0,79.0,41.0,26500000
+231677,M. Rashford,Manchester United,England,21,"ST, LM",83,88,82.0,92.0,84.0,77.0,73.0,45.0,35500000
+232432,L. Jović,Real Madrid,Serbia,21,ST,83,89,82.0,77.0,81.0,74.0,68.0,29.0,36500000

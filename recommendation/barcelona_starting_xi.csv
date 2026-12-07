@@ -1,0 +1,12 @@
+Slot,Position,Player ID,Player,Natural Position,Age,Overall,Potential,Key Attribute,Attribute Value,Market Value,Status
+1,GK,192448,M. ter Stegen,GK,27,90,93,gk_reflexes,90.0,67500000,Selected
+2,LB,189332,Jordi Alba,LB,30,87,87,defending,79.0,40000000,Selected
+3,CB,152729,Piqué,CB,32,88,88,defending,88.0,38000000,Selected
+4,CB,205600,S. Umtiti,CB,25,86,89,defending,86.0,50000000,Selected
+5,RB,227928,Nélson Semedo,RB,25,82,87,defending,77.0,26000000,Selected
+6,CM,168651,I. Rakitić,CM,31,86,86,passing,86.0,38000000,Selected
+7,CDM,181872,A. Vidal,CM,32,84,84,defending,85.0,23500000,Selected
+8,CM,228702,F. de Jong,CM,22,85,91,passing,84.0,52000000,Selected
+9,LW,231443,O. Dembélé,RW,22,84,90,pace,93.0,42500000,Selected
+10,ST,158023,L. Messi,RW,32,94,94,shooting,92.0,95500000,Selected
+11,RW,240654,Carles Pérez,RM,21,67,82,pace,79.0,1700000,Selected

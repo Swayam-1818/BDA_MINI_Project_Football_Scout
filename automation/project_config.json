@@ -1,0 +1,49 @@
+{
+    "project_title": "Intelligent Football Player Selection and Team Recommendation Using Big Data Analytics",
+    "project_path": "/content/drive/MyDrive/BDA_Football_Project",
+    "dataset": "dataset/players_20.csv",
+    "cleaned_dataset": "processed_data/football_cleaned.csv",
+    "versions": {
+        "java": "17",
+        "hadoop": "3.4.2",
+        "pig": "0.18.0",
+        "hive": "4.0.1",
+        "pyspark": "4.0.1"
+    },
+    "spark": {
+        "master": "local[2]",
+        "driver_memory": "4g",
+        "shuffle_partitions": 4
+    },
+    "hdfs": {
+        "default_fs": "hdfs://localhost:9000",
+        "replication": 1
+    },
+    "dashboard": {
+        "port": 8501,
+        "theme": "dark",
+        "primary_color": "#A3E635",
+        "background_color": "#0B1728"
+    },
+    "required_files": [
+        "dataset/players_20.csv",
+        "processed_data/football_cleaned.csv",
+        "processed_data/outfield_players.csv",
+        "processed_data/goalkeepers.csv",
+        "results/club_player_count.csv",
+        "results/club_analytics.csv",
+        "results/position_analytics.csv",
+        "results/nationality_analytics.csv",
+        "results/dataset_summary.json",
+        "results/pig_player_recommendations.csv",
+        "results/hive_club_position_analysis.csv",
+        "pig/football_players.tsv",
+        "recommendation/striker_recommendations.csv",
+        "recommendation/goalkeeper_recommendations.csv",
+        "recommendation/barcelona_starting_xi.csv",
+        "recommendation/barcelona_weak_positions.csv",
+        "benchmark/mapreduce_execution_times.csv",
+        "benchmark/framework_benchmark_results.csv",
+        "benchmark/framework_performance_comparison.csv"
+    ]
+}

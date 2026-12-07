@@ -1,0 +1,5 @@
+Job,Records,Execution_Time_Seconds,Framework,Execution_Mode
+Club Player Count,18278,7.0,Hadoop MapReduce,LocalJobRunner
+Club Attribute Analytics,18278,11.47,Hadoop MapReduce,LocalJobRunner
+Position Attribute Analytics,18278,10.3,Hadoop MapReduce,LocalJobRunner
+Nationality Analytics,18278,10.14,Hadoop MapReduce,LocalJobRunner
